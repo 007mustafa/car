@@ -1,0 +1,75 @@
+.pricing-section {
+  padding: 60px 20px;
+  background: linear-gradient(135deg, #0a0a0a, #001a33);
+  color: #fff;
+  text-align: center;
+}
+
+.pricing-title {
+  font-size: 3rem;
+  margin-bottom: 50px;
+  font-family: 'Orbitron', sans-serif;
+  text-shadow: 0 0 15px #007bff;
+}
+
+.pricing-cards {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 30px;
+  perspective: 1000px;
+}
+
+.pricing-card {
+  background: linear-gradient(145deg, #001f3f, #0a0a0a);
+  border: 2px solid #00aeff;
+  border-radius: 20px;
+  padding: 40px 30px;
+  width: 300px;
+  box-shadow: 0 0 25px rgba(0, 174, 255, 0.6);
+  transform-style: preserve-3d;
+  transition: all 0.4s ease;
+  text-align: center;
+}
+
+.pricing-card h3 {
+  font-size: 1.8rem;
+  margin-bottom: 15px;
+  color: #00aeff;
+  font-family: 'Orbitron', sans-serif;
+}
+
+.price {
+  font-size: 2.5rem;
+  font-weight: bold;
+  margin: 15px 0;
+  color: #ffffff;
+  text-shadow: 0 0 12px #00bfff;
+}
+
+.pricing-card ul {
+  list-style: none;
+  padding: 0;
+  margin: 20px 0;
+}
+
+.pricing-card ul li {
+  margin: 10px 0;
+  font-size: 1rem;
+  color: #d1d5db;
+}
+
+.price-btn {
+  padding: 12px 25px;
+  background: #00aeff;
+  color: #fff;
+  border: none;
+  border-radius: 30px;
+  font-weight: bold;
+  cursor: pointer;
+  transition: background 0.3s ease;
+}
+
+.price-btn:hover {
+  background: #008cd1;
+}
